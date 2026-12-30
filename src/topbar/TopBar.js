@@ -1,4 +1,3 @@
-import React from 'react';
 import PropTypes from 'prop-types';
 import './TopBar.css';
 import logo from '../assets/images/logo.png';
@@ -14,7 +13,7 @@ export function TopBar(props) {
     <div className='top-bar'>
       <img src={logo} className='logo' />
       <div className='break' />
-      <a className='img-link' href='https://github.com/DatAsianBoi123' target='_blank' rel='noreferrer'>
+      <a className='img-link' href='https://github.com/zachrs' target='_blank' rel='noreferrer'>
         <img src={theme === 'dark' ? ghWhite : ghDark} />
       </a>
       <a className='img-link' href='https://www.youtube.com/@datasiqn' target='_blank' rel='noreferrer'>

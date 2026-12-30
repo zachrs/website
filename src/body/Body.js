@@ -15,12 +15,12 @@ export function Body(props) {
         <div className='projects'>
           <Project
             title='Arcadia'
-            link='https://github.com/DatAsianBoi123/ArcadiaPlugin'
+            link='https://github.com/zachrs/ArcadiaPlugin'
             description='An up-coming rogue-lite Minecraft server'
           />
           <Project
             title='CommandCore'
-            link='https://github.com/DatAsianBoi123/CommandCore'
+            link='https://github.com/zachrs/CommandCore'
             description='A powerful command framework for Spigot'
           />
           <Project
@@ -37,7 +37,7 @@ export function Body(props) {
           <br />
           Feel like that&apos;s too formal? You can use <a href='https://discord.com' target='_blank' rel='noreferrer'>Discord 🡥</a>.
           My tag is <code>datasianboi123</code>.
-          I will also be responding to any pull requests or issues posted on my <a href='https://github.com/DatAsianBoi123' target='_blank' rel='noreferrer'>GitHub 🡥</a>. Feel free to create any of those if you find an issue, or want to contribute to my projects!
+          I will also be responding to any pull requests or issues posted on my <a href='https://github.com/zachrs' target='_blank' rel='noreferrer'>GitHub 🡥</a>. Feel free to create any of those if you find an issue, or want to contribute to my projects!
           <br />
           Commissions are coming soon™.
         </p>
